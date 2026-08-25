@@ -527,4 +527,5 @@ Do make sure that your object and C code are able to correctly run across many R
 
 Feedback is welcome, PRs are welcome!
 
-This work is licensed under CC BY-SA 4.0. To view a copy of this license, visit <https://creativecommons.org/licenses/by-sa/4.0/>.
+This work is licensed under either MIT (<https://choosealicense.com/licenses/mit/>) or
+CC BY-SA 4.0 (<https://creativecommons.org/licenses/by-sa/4.0/>).
